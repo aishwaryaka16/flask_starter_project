@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input id="task" placeholder="Enter task">
+<button onclick="add()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function add() {
+  let task = document.getElementById("task");
+  let li = document.createElement("li");
+  li.textContent = task.value;
+  li.onclick = () => li.remove();
+  document.getElementById("list").appendChild(li);
+  task.value = "";
+}
+</script>
+
+</body>
+</html>
